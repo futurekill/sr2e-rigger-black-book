@@ -14,3 +14,6 @@ Manual checks for a live Foundry world with the sr2e system and this module enab
 - [ ] **Bergen (Cargo Module)**: no Pilot rating, Handling 3/6, Body 5, Armor 3, Cargo 1005 (p.36).
 - [ ] **Mistral (Float)** is the float variant (Speed 225/350).
 - [ ] Spot-check five vehicles against the book (system docs/VEHICLE-AUDIT.md lists every page).
+
+## Foundry v14
+- [x] On 14.369 every pack opens with no invalid entry (2026-12-19). Repeat on each new v14 build the table moves to.

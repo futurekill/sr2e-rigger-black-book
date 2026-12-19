@@ -1,6 +1,6 @@
 # Shadowrun 2E: Rigger Black Book
 
-A Foundry VTT V13 module bringing *Rigger Black Book* (FASA 7108, 1st edition) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The vehicle and drone catalog as ready-to-drop vehicle actors, across all 13 book sections: cars, bikes, 4WD, trucks, air-cushion, marine, aircraft, rotorcraft, LTA, security, drones and military.
+A Foundry VTT module bringing *Rigger Black Book* (FASA 7108, 1st edition) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The vehicle and drone catalog as ready-to-drop vehicle actors, across all 13 book sections: cars, bikes, 4WD, trucks, air-cushion, marine, aircraft, rotorcraft, LTA, security, drones and military.
 
 ## Contents
 
@@ -14,7 +14,7 @@ A Foundry VTT V13 module bringing *Rigger Black Book* (FASA 7108, 1st edition) t
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.10.0 or later
 
 ## Installation
